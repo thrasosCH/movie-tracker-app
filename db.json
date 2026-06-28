@@ -1,0 +1,168 @@
+{
+  "genres": [
+    {
+      "id": "1",
+      "name": "Drama"
+    },
+    {
+      "id": "2",
+      "name": "Comedy"
+    },
+    {
+      "id": "3",
+      "name": "Thriller"
+    },
+    {
+      "id": "4",
+      "name": "Sci-Fi"
+    },
+    {
+      "id": "5",
+      "name": "Action"
+    },
+    {
+      "id": "6",
+      "name": "Animation"
+    }
+  ],
+  "movies": [
+    {
+      "id": "1",
+      "title": "Inception",
+      "year": 2010,
+      "director": "Christopher Nolan",
+      "duration": 148,
+      "genreId": 4,
+      "poster": "https://image.tmdb.org/t/p/w500/9gk7adHYeDvHkCSEqAvQNLV5Uge.jpg"
+    },
+    {
+      "id": "2",
+      "title": "The Godfather",
+      "year": 1972,
+      "director": "Francis Ford Coppola",
+      "duration": 175,
+      "genreId": 1,
+      "poster": "https://image.tmdb.org/t/p/w500/3bhkrj58Vtu7enYsRolD1fZdja1.jpg"
+    },
+    {
+      "id": "3",
+      "title": "Pulp Fiction",
+      "year": 1994,
+      "director": "Quentin Tarantino",
+      "duration": 154,
+      "genreId": 3,
+      "poster": "https://image.tmdb.org/t/p/w500/d5iIlFn5s0ImszYzBPb8JPIfbXD.jpg"
+    },
+    {
+      "id": "4",
+      "title": "The Grand Budapest Hotel",
+      "year": 2014,
+      "director": "Wes Anderson",
+      "duration": 99,
+      "genreId": 2,
+      "poster": "https://image.tmdb.org/t/p/w500/eWdyYQreja6JGCzqHWXpWHDrrPo.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Mad Max: Fury Road",
+      "year": 2015,
+      "director": "George Miller",
+      "duration": 120,
+      "genreId": 5,
+      "poster": "https://image.tmdb.org/t/p/w500/8tZYtuWezp8JbcsvHYO0O46tFbo.jpg"
+    },
+    {
+      "id": "6",
+      "title": "Spirited Away",
+      "year": 2001,
+      "director": "Hayao Miyazaki",
+      "duration": 125,
+      "genreId": 6,
+      "poster": "https://image.tmdb.org/t/p/w500/39wmItIWsg5sZMyRUHLkWBcuVCM.jpg"
+    },
+    {
+      "id": "7",
+      "title": "Parasite",
+      "year": 2019,
+      "director": "Bong Joon-ho",
+      "duration": 132,
+      "genreId": 3,
+      "poster": "https://image.tmdb.org/t/p/w500/7IiTTgloJzvGI1TAYymCfbfl3vT.jpg"
+    },
+    {
+      "id": "8",
+      "title": "Interstellar",
+      "year": 2014,
+      "director": "Christopher Nolan",
+      "duration": 169,
+      "genreId": 4,
+      "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "1",
+      "movieId": 1,
+      "rating": 9,
+      "comment": "Mind-bending masterpiece. The visuals are stunning.",
+      "date": "2025-03-15"
+    },
+    {
+      "id": "2",
+      "movieId": 1,
+      "rating": 8,
+      "comment": "Great concept but a bit confusing at times.",
+      "date": "2025-04-02"
+    },
+    {
+      "id": "3",
+      "movieId": 2,
+      "rating": 10,
+      "comment": "A perfect film. Cinematography, acting, story — everything works.",
+      "date": "2025-02-20"
+    },
+    {
+      "id": "4",
+      "movieId": 3,
+      "rating": 9,
+      "comment": "Tarantino at his best. Non-linear storytelling is brilliant.",
+      "date": "2025-05-10"
+    },
+    {
+      "id": "5",
+      "movieId": 4,
+      "rating": 8,
+      "comment": "Visually stunning with great humor. Wes Anderson's style is unique.",
+      "date": "2025-04-22"
+    },
+    {
+      "id": "6",
+      "movieId": 6,
+      "rating": 10,
+      "comment": "Beautiful animation and emotional storytelling. A masterpiece.",
+      "date": "2025-03-30"
+    },
+    {
+      "id": "7",
+      "movieId": 7,
+      "rating": 10,
+      "comment": "Brilliant social commentary. Deserved every award it won.",
+      "date": "2025-05-18"
+    },
+    {
+      "id": "8",
+      "movieId": 8,
+      "rating": 9,
+      "comment": "Epic in every sense. The space sequences are breathtaking.",
+      "date": "2025-04-15"
+    },
+    {
+      "movieId": 2,
+      "rating": 9,
+      "comment": "Πολύ καλή!",
+      "date": "2026-06-28",
+      "id": "e4o4qb3"
+    }
+  ]
+ 
+}
