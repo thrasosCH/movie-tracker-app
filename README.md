@@ -1,16 +1,21 @@
-# React + Vite
+# Movie Tracker App 🎬
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A comprehensive Web Project for managing movies, genres, and user reviews, developed using **React** and **JSON Server**.
 
-Currently, two official plugins are available:
+## 🚀 Features
+- **Full CRUD Functionality:** Seamlessly create, read, update, and delete movies and genres.
+- **Admin Panel:** A dedicated interface for authorized management of the library.
+- **Cascading Delete:** Ensures database integrity by automatically removing all associated reviews when a movie is deleted.
+- **Statistics Dashboard:** Automated calculations providing insights such as Top 5 movies and average ratings per genre.
+- **Search & Filter:** Find movies by title and filter by genre effortlessly.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Technologies Used
+- **Frontend:** React, React Router DOM, CSS (Custom Styling)
+- **Backend/Data:** JSON Server (REST API)
+- **Tooling:** Vite, Git/GitHub
 
-## React Compiler
+## 💻 Installation & Usage
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone the repository:**
+   ```bash
+   git clone [https://github.com/thrasosCH/movie-tracker-app.git](https://github.com/thrasosCH/movie-tracker-app.git)
